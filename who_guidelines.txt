@@ -1,0 +1,49 @@
+SOURCE: WORLD HEALTH ORGANIZATION (WHO) GUIDELINES ON NON-COMMUNICABLE DISEASES (NCDs)
+
+SECTION 1: CARDIOVASCULAR DISEASE (CVD) RISK ASSESSMENT
+1.1 Risk Factors:
+   - Major risk factors include: Age, Gender, Smoking status, Systolic Blood Pressure (SBP), Total Cholesterol, and presence of Diabetes.
+   - High Risk Definition: Individuals with SBP >= 160 mmHg or Diastolic BP >= 100 mmHg are automatically classified as High Risk.
+   - Total Cholesterol > 8 mmol/l (310 mg/dl) indicates High Risk.
+
+1.2 WHO CVD Risk Chart Categories (10-Year Risk of Fatal/Non-fatal Stroke or Heart Attack):
+   - LOW RISK (<10%): Healthy lifestyle advice is the primary intervention.
+   - MODERATE RISK (10% to <20%): Monitor every 6-12 months. Consider drugs if BP >= 140/90 persistently.
+   - HIGH RISK (20% to <30%): Strict BP control required. Statins recommended if cholesterol is elevated.
+   - VERY HIGH RISK (>=30%): Immediate drug therapy required for BP and lipids.
+
+SECTION 2: HYPERTENSION (HIGH BLOOD PRESSURE) GUIDELINES (2024 UPDATES)
+2.1 Classifications:
+   - Normal BP: < 120/80 mmHg.
+   - Elevated BP: Systolic 120-139 mmHg OR Diastolic 70-89 mmHg. Lifestyle changes recommended.
+   - Hypertension: Systolic >= 140 mmHg OR Diastolic >= 90 mmHg. Drug treatment usually required.
+   
+2.2 Treatment Targets:
+   - The primary target for most adults is SBP 120-129 mmHg.
+   - For older adults (>80 years), the target is looser (SBP < 140 mmHg) to avoid dizziness/falls.
+   - Salt Intake: World Health Organization recommends less than 5g of salt (approx 1 teaspoon) per day.
+
+SECTION 3: DIABETES TYPE 2 PREVENTION & MANAGEMENT
+3.1 Diagnostic Criteria:
+   - Fasting Plasma Glucose >= 126 mg/dL (7.0 mmol/L) signals diabetes.
+   - HbA1c >= 6.5% signals diabetes.
+   - Prediabetes: Fasting Glucose 100-125 mg/dL.
+
+3.2 Prevention Guidelines:
+   - Weight Loss: Losing 5-7% of body weight reduces risk significantly for pre-diabetics.
+   - Physical Activity: At least 150 minutes of moderate-intensity aerobic activity (e.g., brisk walking) per week.
+   - Diet: Replace saturated fats (butter, cheese) with unsaturated fats (olive oil, nuts). Increase fiber intake (vegetables, whole grains).
+
+SECTION 4: OBESITY AND BMI STANDARDS
+4.1 BMI Categories (Body Mass Index):
+   - Underweight: < 18.5
+   - Normal weight: 18.5 – 24.9
+   - Overweight: 25 – 29.9
+   - Obesity Class I: 30 – 34.9 (High risk of CVD and Diabetes)
+   - Obesity Class II: 35 – 39.9
+   - Obesity Class III: >= 40
+
+SECTION 5: GENERAL LIFESTYLE INTERVENTIONS (WHO 'BEST BUYS')
+   - Tobacco: Complete cessation is the single most effective intervention for CVD risk.
+   - Alcohol: Limit intake. Alcohol increases BP and triglycerides.
+   - Sleep: Adults aged 18–60 years should sleep at least 7 hours each night for optimal heart health.
