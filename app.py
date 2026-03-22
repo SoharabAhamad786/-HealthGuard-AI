@@ -8,6 +8,7 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
+from dotenv import load_dotenv
 from sklearn.ensemble import RandomForestClassifier
 
 from data_store import init_db, load_recent_analyses, load_recent_documents, save_analysis, save_document
@@ -28,6 +29,7 @@ except ImportError:
 
 
 st.set_page_config(page_title="HealthGuard AI | Compound Risk", page_icon="Health", layout="wide")
+load_dotenv()
 
 
 def local_css():

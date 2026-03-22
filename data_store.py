@@ -1,10 +1,13 @@
 import json
+import os
 import sqlite3
 from pathlib import Path
 
+from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent
-DB_PATH = BASE_DIR / "healthguard_history.db"
+load_dotenv()
+DB_PATH = Path(os.environ.get("HEALTHGUARD_HISTORY_DB", BASE_DIR / "healthguard_history.db"))
 
 
 def get_connection():

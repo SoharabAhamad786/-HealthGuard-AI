@@ -1,9 +1,15 @@
+import os
 import sqlite3
 import hashlib
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 def get_connection():
     # This creates a local database file called users.db
-    return sqlite3.connect('users.db', check_same_thread=False)
+    db_path = os.environ.get("USER_AUTH_DB", "users.db")
+    return sqlite3.connect(db_path, check_same_thread=False)
 
 def create_table():
     conn = get_connection()
